@@ -24,7 +24,7 @@ My Alpha/Beta Quests:
 My Collaborations:
 
 1.  Demo Quest EX - With Phantom Menace - Released 2005 in Version 1.92, updated 2018 in Version 2.50.2
-2.  Demo Quest SP - With Phantom Menace (retired) - Released 2017 in version 2.50.2, updated 2019 in version 2.53
+2.  Demo Quest SP - Based on Phantom Menace (retired) - Released 2017 in version 2.50.2, updated 2019 in version 2.53
 3.  Tiny Quest Gold - With/Approved by Shadowblazer - Released 2019, Version 2.55 A 39 (if I'm wrong correct me)
 
 My Abandoned Quests:
