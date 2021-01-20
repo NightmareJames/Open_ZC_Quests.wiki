@@ -18,8 +18,10 @@ My Alpha/Beta/Gamma Quests:
 
 1.  New Quest BS:  Started 2002, updated 2020, now in Version 2.55 A 85, heavily in development
 2.  James Quest 2:  Started 2004, updated 2021, now in Version 2.55 A 85, heavily in development
-3.  Zelda NES Remastered (V 2.0):  Started 2017, updated 2021, now in Version 2.55 A 86, currently in Public Gamma 2
-4.  Zelda:  Downfall:  Started 2018, updated 2021, updated 2021, now in Version 2.55  A 86, currently in Public Beta 7
+3.  Zelda NES Remastered (V 2.0):  Started 2017, updated 2021, now in Version 2.55 A 86, currently in Public Gamma 2*
+4.  Zelda:  Downfall:  Started 2018, updated 2021, updated 2021, now in Version 2.55  A 86, currently in Public Beta 7*
+
+*Note:  Alpha 86 is not publically available yet and currently in testing.  Both of these versions are currently not available and the last A 85 versions are available here
 
 My Collaborations:
 
